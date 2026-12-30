@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Luxe Studio — a fashion house for expressive, modern personal style. Explore the latest edit.">
+  <title>Luxe Studio — Dress Like You Mean It</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Italiana&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topline"><span>INDEPENDENT STYLE HOUSE · EST. 2026</span><span>FREE DELIVERY ON ORDERS OVER PKR 10,000</span><span>ISSUE Nº 01 — THE NEW MOOD</span></div>
+  <header class="header">
+    <a class="wordmark" href="#home">LUXE<span>®</span></a>
+    <nav class="nav" id="mainNav">
+      <a href="#collection">Shop the edit</a><a href="#manifesto">The mood</a><a href="#journal">Style journal</a><a href="#contact">Find us</a>
+    </nav>
+    <a class="bag-link" href="#collection">THE COLLECTION <b>↗</b></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-kicker"><span class="red-dot"></span> NOT HERE TO BLEND IN</div>
+      <div class="hero-title-wrap">
+        <h1>MAKE<br><i>ROOM</i><br>FOR <span>YOU.</span></h1>
+        <p class="hero-sidecopy">A new point of view on getting dressed. Strong shapes, unexpected details and pieces with a little more personality.</p>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1800&q=90" alt="High-fashion editorial look">
+        <div class="hero-stamp">THE<br>NEW<br>LOOK <b>↘</b></div>
+        <div class="hero-caption"><span>01 / CAMPAIGN</span><span>CONFIDENCE LOOKS GOOD ON YOU.</span></div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE ↓</span><span>DESIGNED TO BE NOTICED.</span><span>LS / 001</span></div>
+    </section>
+
+    <div class="ticker" aria-label="Luxe Studio slogan"><div class="ticker-track">YOUR STYLE. YOUR RULES. <b>✳</b> YOUR STYLE. YOUR RULES. <b>✳</b> YOUR STYLE. YOUR RULES. <b>✳</b></div></div>
+
+    <section class="collection section" id="collection">
+      <div class="section-top">
+        <div><p class="eyebrow">01 — THE CURATED DROP</p><h2>THE<br><em>GOOD</em> STUFF.</h2></div>
+        <div class="collection-intro"><p>Not more clothes. Better choices. Meet the pieces bringing a fresh energy to your everyday rotation.</p><span>CURATED FOR THE BOLD-HEARTED.</span></div>
+      </div>
+      <div class="filters" aria-label="Filter collection">
+        <button class="filter active" data-filter="all">VIEW ALL <sup>04</sup></button>
+        <button class="filter" data-filter="clothing">THE FITS</button>
+        <button class="filter" data-filter="accessories">THE EXTRAS</button>
+        <button class="filter" data-filter="essentials">THE EVERYDAY</button>
+      </div>
+      <div class="product-grid">
+        <article class="product-card card-tall" data-category="clothing">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1100&q=85" alt="Statement tailored outfit"><span class="image-index">01 / FIT</span><button class="quick-view" data-name="The Main Character Blazer" data-price="PKR 12,900">DISCOVER PIECE ↗</button><span class="card-word">POWER<br>MOVE.</span></div>
+          <div class="product-info"><div><span class="product-type">THE STATEMENT PIECE</span><h3>The Main Character Blazer</h3></div><strong>PKR 12,900</strong></div>
+        </article>
+        <article class="product-card card-offset" data-category="clothing">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85" alt="Contemporary street-style fashion"><span class="image-index">02 / FIT</span><button class="quick-view" data-name="After Hours Shirt" data-price="PKR 6,400">DISCOVER PIECE ↗</button></div>
+          <div class="product-info"><div><span class="product-type">THE EASY ICON</span><h3>After Hours Shirt</h3></div><strong>PKR 6,400</strong></div>
+        </article>
+        <article class="product-card card-accessory" data-category="accessories">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1000&q=85" alt="Sculptural leather handbag"><span class="image-index">03 / EXTRA</span><button class="quick-view" data-name="The Object Bag" data-price="PKR 8,200">DISCOVER PIECE ↗</button><span class="circle-note">A LITTLE<br>EXTRA.</span></div>
+          <div class="product-info"><div><span class="product-type">THE FINISHING TOUCH</span><h3>The Object Bag</h3></div><strong>PKR 8,200</strong></div>
+        </article>
+        <article class="product-card card-wide" data-category="essentials">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85" alt="Modern everyday fashion look"><span class="image-index">04 / EVERYDAY</span><button class="quick-view" data-name="Off-Duty Uniform" data-price="PKR 7,100">DISCOVER PIECE ↗</button><span class="card-word">OFF<br>DUTY.</span></div>
+          <div class="product-info"><div><span class="product-type">THE DAILY GO-TO</span><h3>Off-Duty Uniform</h3></div><strong>PKR 7,100</strong></div>
+        </article>
+      </div>
+      <p class="sample-note">* Product names and prices are sample content for this student website project.</p>
+    </section>
+
+    <section class="manifesto" id="manifesto">
+      <div class="manifesto-photo"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=85" alt="Expressive fashion portrait"><span class="photo-label">LUXE STUDIO — VISUAL STORY Nº 01</span></div>
+      <div class="manifesto-copy"><p class="eyebrow">02 — THE LUXE MANIFESTO</p><h2>DON'T<br>DRESS FOR<br><i>THE ROOM.</i></h2><p class="manifesto-text">Dress for the way you want to feel when you walk into it. We believe fashion is less about following a rulebook and more about writing your own.</p><a class="circle-link" href="#journal">OUR POINT OF VIEW <span>↗</span></a><span class="manifesto-number">LS / 2026</span></div>
+    </section>
+
+    <section class="journal section" id="journal">
+      <div class="journal-heading"><div><p class="eyebrow">03 — NOTES FROM THE STUDIO</p><h2>THE STYLE<br><em>FILE.</em></h2></div><p>Little reminders, fresh perspectives<br>and inspiration worth keeping.</p></div>
+      <div class="journal-grid">
+        <article class="journal-card"><div class="journal-image"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85" alt="Curated neutral wardrobe"></div><span>01 / STYLE NOTE</span><h3>Build a wardrobe that feels like you.</h3><p>Start with pieces that work hard, then add the unexpected.</p></article>
+        <article class="journal-card"><div class="journal-image"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85" alt="Street style inspiration"></div><span>02 / THE ATTITUDE</span><h3>Confidence is always in season.</h3><p>The best styling trick? Wearing it like you mean it.</p></article>
+        <article class="journal-card"><div class="journal-image"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85" alt="Modern fashion inspiration"></div><span>03 / THE EDIT</span><h3>Make everyday an occasion.</h3><p>There is no need to save your favourite pieces.</p></article>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <p class="eyebrow">THE GOOD NEWS CLUB</p><h2>GET IN<br><em>THE LOOP.</em></h2>
+      <p>Fresh drops, studio notes and a little inspiration. Straight to your inbox.</p>
+      <form id="newsletterForm" class="newsletter-form"><label class="sr-only" for="email">Email address</label><input id="email" type="email" placeholder="YOUR EMAIL ADDRESS" required><button type="submit">COUNT ME IN ↗</button></form>
+      <p class="form-message" id="newsletterMessage" aria-live="polite"></p>
+      <span class="newsletter-star">✳</span>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer-main"><a class="footer-logo" href="#home">LUXE<span>®</span></a><div class="footer-tagline">DRESS LIKE<br>YOU MEAN IT.</div><div class="footer-contact"><span>HAVE A QUESTION?</span><a href="mailto:hello@luxestudio.example">HELLO@LUXESTUDIO.EXAMPLE ↗</a><span class="socials">INSTAGRAM&nbsp;&nbsp; PINTEREST&nbsp;&nbsp; TIKTOK</span></div></div>
+    <div class="footer-bottom"><span>© 2026 LUXE STUDIO. STUDENT PROJECT DEMO.</span><a href="#home">BACK TO THE TOP ↑</a><span>MADE WITH PERSONALITY.</span></div>
+  </footer>
+
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden><div class="modal-card"><button class="modal-close" id="modalClose" aria-label="Close">×</button><p class="eyebrow">LUXE STUDIO / PIECE DETAILS</p><h2 id="modalTitle"></h2><p id="modalPrice"></p><p class="modal-description">A standout addition to your rotation. This sample product preview demonstrates an interactive feature of the Luxe Studio website.</p><button class="modal-done" id="modalDone">BACK TO THE EDIT ↗</button></div></div>
+  <script src="js/script.js"></script>
+</body>
+</html>
